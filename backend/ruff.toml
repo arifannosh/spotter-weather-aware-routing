@@ -1,0 +1,19 @@
+# Python lint rules. Run from backend/:  python -m ruff check .
+line-length = 140
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[lint]
+# pycodestyle, pyflakes, import order, bugbear, pyupgrade, simplify, comprehensions.
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4"]
+ignore = [
+    # zip(path, path[1:]) is the deliberate "consecutive pairs" idiom; the two sides differ in length by design.
+    "B905",
+]
+
+[lint.isort]
+known-first-party = ["apps", "config", "tests"]
+
+[lint.per-file-ignores]
+# Test tables are kept one case per line for readability, and the thresholds are literal data.
+"tests/**" = ["E501"]
