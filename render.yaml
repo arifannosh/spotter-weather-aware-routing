@@ -1,0 +1,44 @@
+# Render Blueprint for the backend API. The frontend is deployed separately on Vercel (frontend/vercel.json).
+# Secrets are never written here: variables marked "sync: false" are typed into the Render dashboard.
+# Step by step instructions: docs/DEPLOYMENT.md
+services:
+  - type: web
+    name: spotter-weather-routing-api
+    runtime: python
+    plan: free # free instances sleep when idle: the first request after a pause takes about a minute
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn config.wsgi:application -c gunicorn.conf.py
+    healthCheckPath: /api/health/
+    autoDeployTrigger: commit # redeploy on every push to the connected branch ("off" to deploy by hand)
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.1
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_DEBUG
+        value: "false"
+      # Render's load balancer ends TLS and itself redirects http to https (both stated in Render's docs), so
+      # DJANGO_SSL_REDIRECT is deliberately NOT set: it would be redundant, and it would redirect forever if
+      # the forwarded-scheme header below were ever missing. Render's docs do not say that it forwards
+      # X-Forwarded-Proto, so trusting it is only used for the HSTS header, which is harmless if it is absent.
+      # The service's own host name is allowed automatically (RENDER_EXTERNAL_HOSTNAME); add a custom domain
+      # to DJANGO_ALLOWED_HOSTS.
+      - key: DJANGO_TRUST_PROXY_SSL_HEADER
+        value: "true"
+      - key: DJANGO_HSTS_SECONDS
+        value: "3600" # raise only after the https site has been confirmed to work
+      - key: LOG_LEVEL
+        value: INFO
+      - key: UPSTREAM_TIMEOUT_SECONDS
+        value: "10"
+      # The exact address of the deployed frontend, for example https://your-app.vercel.app (no trailing slash).
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
+      # "google" or "openrouteservice". Then set the key for the one you choose.
+      - key: ROUTING_PROVIDER
+        sync: false
+      - key: GOOGLE_ROUTES_API_KEY
+        sync: false
+      - key: OPENROUTESERVICE_API_KEY
+        sync: false
