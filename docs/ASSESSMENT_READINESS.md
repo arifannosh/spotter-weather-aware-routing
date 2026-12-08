@@ -41,6 +41,10 @@ Each item was actually run, with the result recorded in [TESTING.md](TESTING.md)
   processes; `check --deploy` reports only four documented notes.
 - **`render.yaml`** is valid YAML, its fields and the Python version format match Render's blueprint documentation, and
   `PORT`, `RENDER_EXTERNAL_HOSTNAME` and the free-plan sleep behaviour match Render's documentation.
+- **Pushed to GitHub** (2026-12-08): `main`, five commits, 249 files, to the repository named in [GitHub](#github). The
+  remote was checked first (the signed-in account owns it, it was empty). The only env files on GitHub are the two
+  `.env.example` templates.
+- **A fresh clone of the committed code** (no `.env`, no ignored files) passes the 946 backend tests and Ruff.
 
 ### Implemented but not verified
 
@@ -56,12 +60,12 @@ The code exists and is covered by tests with stand-ins, but it has not been run 
 | **HSTS header on Render** | Set up to be harmless if absent | Render's documentation does not say it forwards `X-Forwarded-Proto`; check after the first deploy |
 | **Responsive layout on a real Google map** | Page layout checked at a mobile size (no overflow) | The map at a mobile size |
 | **Provider timeouts and rate limits** | Simulated failures tested | Real 429 and timeout answers were not triggered |
+| **Frontend from a fresh clone** (`npm ci`, tests, build) | The same code passes all of these in the working folder | The fresh-clone run was started and stopped before it finished, so it was not confirmed |
 
 ### Not completed
 
 - **Deployment** to Render and Vercel (no accounts or access from this environment). No hosted address exists.
 - **The hosted production acceptance test** (it needs the deployment).
-- **Pushing to GitHub** (needs your confirmation; see [GitHub](#github)).
 - **Code coverage measurement.** No coverage figure is claimed.
 - **Reading OpenRouteService's terms and attribution requirements** (the page could not be read). The app shows no credit for
   OpenRouteService or OpenStreetMap, which may be required if you use that provider for anything public.
@@ -148,11 +152,10 @@ the production build against the real backend:
 | | |
 | --- | --- |
 | Configured remote | `https://github.com/arifannosh/spotter-weather-aware-routing` |
-| State when last checked | The repository exists, is **public** and **empty**; nothing has been pushed |
-| **GitHub URL for submission** | `https://github.com/arifannosh/spotter-weather-aware-routing` once pushed. Update this line after pushing |
+| State | **Pushed** on 2026-12-08: branch `main`, five commits, 249 files. The repository is **public** |
+| **GitHub URL for submission** | `https://github.com/arifannosh/spotter-weather-aware-routing` |
 
-Before pushing, confirm this is the repository you intend to publish to, and that you accept what a public
-repository makes visible, including the author name and email in the commit history.
+A public repository shows the author name and email from the local git configuration on every commit.
 
 ## Known limitations
 
@@ -175,7 +178,7 @@ Script: [LOOM_SCRIPT.md](LOOM_SCRIPT.md) (8 minutes, seven segments).
 - [ ] Google browser key set and the map actually draws (otherwise segment 5 cannot be recorded as written)
 - [ ] One dry run of the exact trip, so the wait time and the result are known
 - [ ] Terminals ready: `python -m pytest` (946 passed), `npm test` (413 passed)
-- [ ] GitHub address filled in (after pushing) and the repository page open
+- [ ] GitHub repository page open (`https://github.com/arifannosh/spotter-weather-aware-routing`)
 - [ ] Hosted address filled in **only if you deployed and tested it**; otherwise use the "not deployed" wording in the script
 - [ ] Nothing on screen shows a key, `.env` file or address you do not want public
 
@@ -185,7 +188,6 @@ Script: [LOOM_SCRIPT.md](LOOM_SCRIPT.md) (8 minutes, seven segments).
    as the demonstrated provider, and say so).
 2. Set the Google browser key, load the dashboard, and look at the map, markers, heatmap and slider on it. Fix anything
    that looks wrong, and update the "not verified" rows above.
-3. Confirm the remote, then push.
-4. Deploy by following [DEPLOYMENT.md](DEPLOYMENT.md) and run the [acceptance test](DEPLOYMENT.md#acceptance-test). Record
+3. Deploy by following [DEPLOYMENT.md](DEPLOYMENT.md) and run the [acceptance test](DEPLOYMENT.md#acceptance-test). Record
    the hosted address and the result here.
-5. Record the Loom.
+4. Record the Loom.
