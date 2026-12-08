@@ -20,8 +20,10 @@ export function AppFooter({ weatherSource }: { weatherSource?: WeatherSource }) 
       <Stack spacing={0.5}>
         <WeatherAttribution source={weatherSource} />
         <Typography variant="caption" color="text.secondary">
-          Routes and map by Google. Risk levels come from the forecast at the time the truck is
-          expected to arrive and support a dispatcher’s decision; they do not replace it.
+          Routes come from the routing provider the server is set up with (Google, or
+          OpenRouteService when selected); the map is Google Maps. Risk levels come from the
+          forecast at the time the truck is expected to arrive and support a dispatcher’s decision;
+          they do not replace it.
         </Typography>
       </Stack>
     </Box>
