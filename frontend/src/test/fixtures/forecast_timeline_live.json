@@ -1,0 +1,2548 @@
+{
+  "request": {
+    "load_weight_lb": 35000,
+    "routes": [
+      {
+        "route_id": "route-1",
+        "name": "Route 1",
+        "duration_seconds": 19800.0,
+        "arrival_time": "2026-12-08T13:10:52Z",
+        "checkpoints": [
+          {
+            "checkpoint_id": "route-1-cp-1",
+            "latitude": 41.525,
+            "longitude": -88.082,
+            "distance_from_origin_miles": 40.0,
+            "arrival_time": "2026-12-08T08:20:52Z"
+          },
+          {
+            "checkpoint_id": "route-1-cp-2",
+            "latitude": 41.368,
+            "longitude": -89.466,
+            "distance_from_origin_miles": 105.0,
+            "arrival_time": "2026-12-08T09:25:52Z"
+          },
+          {
+            "checkpoint_id": "route-1-cp-3",
+            "latitude": 41.524,
+            "longitude": -90.578,
+            "distance_from_origin_miles": 165.0,
+            "arrival_time": "2026-12-08T10:25:52Z"
+          },
+          {
+            "checkpoint_id": "route-1-cp-4",
+            "latitude": 41.661,
+            "longitude": -91.53,
+            "distance_from_origin_miles": 220.0,
+            "arrival_time": "2026-12-08T11:20:52Z"
+          },
+          {
+            "checkpoint_id": "route-1-cp-5",
+            "latitude": 41.586,
+            "longitude": -93.625,
+            "distance_from_origin_miles": 330.0,
+            "arrival_time": "2026-12-08T13:10:52Z"
+          }
+        ]
+      },
+      {
+        "route_id": "route-2",
+        "name": "Route 2",
+        "duration_seconds": 16690.909090909092,
+        "arrival_time": "2026-12-08T12:19:02.909091Z",
+        "checkpoints": [
+          {
+            "checkpoint_id": "route-2-cp-1",
+            "latitude": 41.12,
+            "longitude": -87.861,
+            "distance_from_origin_miles": 60.0,
+            "arrival_time": "2026-12-08T08:46:19.272727Z"
+          },
+          {
+            "checkpoint_id": "route-2-cp-2",
+            "latitude": 40.484,
+            "longitude": -88.993,
+            "distance_from_origin_miles": 135.0,
+            "arrival_time": "2026-12-08T10:08:08.363636Z"
+          },
+          {
+            "checkpoint_id": "route-2-cp-3",
+            "latitude": 40.694,
+            "longitude": -89.589,
+            "distance_from_origin_miles": 165.0,
+            "arrival_time": "2026-12-08T10:40:52Z"
+          },
+          {
+            "checkpoint_id": "route-2-cp-4",
+            "latitude": 40.947,
+            "longitude": -90.371,
+            "distance_from_origin_miles": 215.0,
+            "arrival_time": "2026-12-08T11:35:24.727273Z"
+          },
+          {
+            "checkpoint_id": "route-2-cp-5",
+            "latitude": 40.808,
+            "longitude": -91.113,
+            "distance_from_origin_miles": 255.0,
+            "arrival_time": "2026-12-08T12:19:02.909091Z"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "load_weight_lb": 35000.0,
+    "weather": {
+      "source": {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "license": "CC BY 4.0"
+      }
+    },
+    "travel_times_note": "Routes and travel times are those of the original departure; only the weather moves. Traffic at another hour could change how long each route takes, and that is not modelled.",
+    "steps": [
+      {
+        "offset_hours": 0,
+        "routes": [
+          {
+            "route_id": "route-1",
+            "arrival_time": "2026-12-08T13:10:52Z",
+            "risk_summary": {
+              "route_id": "route-1",
+              "total_distance_miles": 330.0,
+              "duration_seconds": 19800.0,
+              "low_miles": 330.0,
+              "moderate_miles": 0.0,
+              "high_miles": 0.0,
+              "severe_miles": 0.0,
+              "no_travel_miles": 0.0,
+              "unknown_miles": 0.0,
+              "assessed_miles": 330.0,
+              "average_risk": 1.0,
+              "highest_level": {
+                "key": "low",
+                "label": "Low",
+                "score": 1
+              },
+              "weather_complete": true,
+              "contains_no_travel": false
+            },
+            "verdict": {
+              "status": "alternative",
+              "rank": 2,
+              "reason": "Same risk as Route 2 but slower (5 h 30 min against 4 h 38 min)."
+            },
+            "checkpoints": [
+              {
+                "checkpoint_id": "route-1-cp-1",
+                "arrival_time": "2026-12-08T08:20:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T08:00:00Z",
+                  "wind_mph": 7.084,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 7.084,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 7.084 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 0.0,
+                  "represented_to_miles": 72.5
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-2",
+                "arrival_time": "2026-12-08T09:25:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T09:00:00Z",
+                  "wind_mph": 6.835,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 6.835,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 6.835 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 72.5,
+                  "represented_to_miles": 135.0
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-3",
+                "arrival_time": "2026-12-08T10:25:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T10:00:00Z",
+                  "wind_mph": 5.344,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 5.344,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 5.344 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 135.0,
+                  "represented_to_miles": 192.5
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-4",
+                "arrival_time": "2026-12-08T11:20:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T11:00:00Z",
+                  "wind_mph": 5.592,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 5.592,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 5.592 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 192.5,
+                  "represented_to_miles": 275.0
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-5",
+                "arrival_time": "2026-12-08T13:10:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T13:00:00Z",
+                  "wind_mph": 2.92,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 2.92,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 2.92 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 275.0,
+                  "represented_to_miles": 330.0
+                }
+              }
+            ]
+          },
+          {
+            "route_id": "route-2",
+            "arrival_time": "2026-12-08T12:19:02.909091Z",
+            "risk_summary": {
+              "route_id": "route-2",
+              "total_distance_miles": 255.0,
+              "duration_seconds": 16690.909090909092,
+              "low_miles": 255.0,
+              "moderate_miles": 0.0,
+              "high_miles": 0.0,
+              "severe_miles": 0.0,
+              "no_travel_miles": 0.0,
+              "unknown_miles": 0.0,
+              "assessed_miles": 255.0,
+              "average_risk": 1.0,
+              "highest_level": {
+                "key": "low",
+                "label": "Low",
+                "score": 1
+              },
+              "weather_complete": true,
+              "contains_no_travel": false
+            },
+            "verdict": {
+              "status": "recommended",
+              "rank": 1,
+              "reason": "Recommended: it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min)."
+            },
+            "checkpoints": [
+              {
+                "checkpoint_id": "route-2-cp-1",
+                "arrival_time": "2026-12-08T08:46:19.272727Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T09:00:00Z",
+                  "wind_mph": 6.089,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 6.089,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 6.089 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 0.0,
+                  "represented_to_miles": 97.5
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-2",
+                "arrival_time": "2026-12-08T10:08:08.363636Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T10:00:00Z",
+                  "wind_mph": 8.078,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 8.078,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 8.078 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 97.5,
+                  "represented_to_miles": 150.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-3",
+                "arrival_time": "2026-12-08T10:40:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T11:00:00Z",
+                  "wind_mph": 6.338,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 6.338,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 6.338 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 150.0,
+                  "represented_to_miles": 190.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-4",
+                "arrival_time": "2026-12-08T11:35:24.727273Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T12:00:00Z",
+                  "wind_mph": 8.823,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 8.823,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 8.823 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 190.0,
+                  "represented_to_miles": 235.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-5",
+                "arrival_time": "2026-12-08T12:19:02.909091Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T12:00:00Z",
+                  "wind_mph": 9.942,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 9.942,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 9.942 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 235.0,
+                  "represented_to_miles": 255.0
+                }
+              }
+            ]
+          }
+        ],
+        "recommendation": {
+          "status": "recommended",
+          "recommended_route_id": "route-2",
+          "message": "Route 2 is recommended: it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min).",
+          "deciding_factor": "it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min)",
+          "caveats": []
+        }
+      },
+      {
+        "offset_hours": 1,
+        "routes": [
+          {
+            "route_id": "route-1",
+            "arrival_time": "2026-12-08T14:10:52Z",
+            "risk_summary": {
+              "route_id": "route-1",
+              "total_distance_miles": 330.0,
+              "duration_seconds": 19800.0,
+              "low_miles": 330.0,
+              "moderate_miles": 0.0,
+              "high_miles": 0.0,
+              "severe_miles": 0.0,
+              "no_travel_miles": 0.0,
+              "unknown_miles": 0.0,
+              "assessed_miles": 330.0,
+              "average_risk": 1.0,
+              "highest_level": {
+                "key": "low",
+                "label": "Low",
+                "score": 1
+              },
+              "weather_complete": true,
+              "contains_no_travel": false
+            },
+            "verdict": {
+              "status": "alternative",
+              "rank": 2,
+              "reason": "Same risk as Route 2 but slower (5 h 30 min against 4 h 38 min)."
+            },
+            "checkpoints": [
+              {
+                "checkpoint_id": "route-1-cp-1",
+                "arrival_time": "2026-12-08T09:20:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T09:00:00Z",
+                  "wind_mph": 7.954,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 7.954,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 7.954 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 0.0,
+                  "represented_to_miles": 72.5
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-2",
+                "arrival_time": "2026-12-08T10:25:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T10:00:00Z",
+                  "wind_mph": 7.643,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 7.643,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 7.643 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 72.5,
+                  "represented_to_miles": 135.0
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-3",
+                "arrival_time": "2026-12-08T11:25:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T11:00:00Z",
+                  "wind_mph": 5.22,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 5.22,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 5.22 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 135.0,
+                  "represented_to_miles": 192.5
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-4",
+                "arrival_time": "2026-12-08T12:20:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T12:00:00Z",
+                  "wind_mph": 6.089,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 6.089,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 6.089 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 192.5,
+                  "represented_to_miles": 275.0
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-5",
+                "arrival_time": "2026-12-08T14:10:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T14:00:00Z",
+                  "wind_mph": 1.305,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 1.305,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 1.305 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 275.0,
+                  "represented_to_miles": 330.0
+                }
+              }
+            ]
+          },
+          {
+            "route_id": "route-2",
+            "arrival_time": "2026-12-08T13:19:02.909091Z",
+            "risk_summary": {
+              "route_id": "route-2",
+              "total_distance_miles": 255.0,
+              "duration_seconds": 16690.909090909092,
+              "low_miles": 255.0,
+              "moderate_miles": 0.0,
+              "high_miles": 0.0,
+              "severe_miles": 0.0,
+              "no_travel_miles": 0.0,
+              "unknown_miles": 0.0,
+              "assessed_miles": 255.0,
+              "average_risk": 1.0,
+              "highest_level": {
+                "key": "low",
+                "label": "Low",
+                "score": 1
+              },
+              "weather_complete": true,
+              "contains_no_travel": false
+            },
+            "verdict": {
+              "status": "recommended",
+              "rank": 1,
+              "reason": "Recommended: it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min)."
+            },
+            "checkpoints": [
+              {
+                "checkpoint_id": "route-2-cp-1",
+                "arrival_time": "2026-12-08T09:46:19.272727Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T10:00:00Z",
+                  "wind_mph": 7.456,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 7.456,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 7.456 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 0.0,
+                  "represented_to_miles": 97.5
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-2",
+                "arrival_time": "2026-12-08T11:08:08.363636Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T11:00:00Z",
+                  "wind_mph": 8.451,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 8.451,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 8.451 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 97.5,
+                  "represented_to_miles": 150.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-3",
+                "arrival_time": "2026-12-08T11:40:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T12:00:00Z",
+                  "wind_mph": 6.649,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 6.649,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 6.649 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 150.0,
+                  "represented_to_miles": 190.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-4",
+                "arrival_time": "2026-12-08T12:35:24.727273Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T13:00:00Z",
+                  "wind_mph": 7.891,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 7.891,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 7.891 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 190.0,
+                  "represented_to_miles": 235.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-5",
+                "arrival_time": "2026-12-08T13:19:02.909091Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-08T13:00:00Z",
+                  "wind_mph": 9.196,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 9.196,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 9.196 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 235.0,
+                  "represented_to_miles": 255.0
+                }
+              }
+            ]
+          }
+        ],
+        "recommendation": {
+          "status": "recommended",
+          "recommended_route_id": "route-2",
+          "message": "Route 2 is recommended: it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min).",
+          "deciding_factor": "it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min)",
+          "caveats": []
+        }
+      },
+      {
+        "offset_hours": 24,
+        "routes": [
+          {
+            "route_id": "route-1",
+            "arrival_time": "2026-12-09T13:10:52Z",
+            "risk_summary": {
+              "route_id": "route-1",
+              "total_distance_miles": 330.0,
+              "duration_seconds": 19800.0,
+              "low_miles": 330.0,
+              "moderate_miles": 0.0,
+              "high_miles": 0.0,
+              "severe_miles": 0.0,
+              "no_travel_miles": 0.0,
+              "unknown_miles": 0.0,
+              "assessed_miles": 330.0,
+              "average_risk": 1.0,
+              "highest_level": {
+                "key": "low",
+                "label": "Low",
+                "score": 1
+              },
+              "weather_complete": true,
+              "contains_no_travel": false
+            },
+            "verdict": {
+              "status": "alternative",
+              "rank": 2,
+              "reason": "Same risk as Route 2 but slower (5 h 30 min against 4 h 38 min)."
+            },
+            "checkpoints": [
+              {
+                "checkpoint_id": "route-1-cp-1",
+                "arrival_time": "2026-12-09T08:20:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T08:00:00Z",
+                  "wind_mph": 3.604,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 3.604,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 3.604 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 0.0,
+                  "represented_to_miles": 72.5
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-2",
+                "arrival_time": "2026-12-09T09:25:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T09:00:00Z",
+                  "wind_mph": 1.429,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 1.429,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 1.429 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 72.5,
+                  "represented_to_miles": 135.0
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-3",
+                "arrival_time": "2026-12-09T10:25:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T10:00:00Z",
+                  "wind_mph": 2.423,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 2.423,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 2.423 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 135.0,
+                  "represented_to_miles": 192.5
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-4",
+                "arrival_time": "2026-12-09T11:20:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T11:00:00Z",
+                  "wind_mph": 2.485,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 2.485,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 2.485 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 192.5,
+                  "represented_to_miles": 275.0
+                }
+              },
+              {
+                "checkpoint_id": "route-1-cp-5",
+                "arrival_time": "2026-12-09T13:10:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T13:00:00Z",
+                  "wind_mph": 3.231,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 3.231,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 3.231 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 275.0,
+                  "represented_to_miles": 330.0
+                }
+              }
+            ]
+          },
+          {
+            "route_id": "route-2",
+            "arrival_time": "2026-12-09T12:19:02.909091Z",
+            "risk_summary": {
+              "route_id": "route-2",
+              "total_distance_miles": 255.0,
+              "duration_seconds": 16690.909090909092,
+              "low_miles": 255.0,
+              "moderate_miles": 0.0,
+              "high_miles": 0.0,
+              "severe_miles": 0.0,
+              "no_travel_miles": 0.0,
+              "unknown_miles": 0.0,
+              "assessed_miles": 255.0,
+              "average_risk": 1.0,
+              "highest_level": {
+                "key": "low",
+                "label": "Low",
+                "score": 1
+              },
+              "weather_complete": true,
+              "contains_no_travel": false
+            },
+            "verdict": {
+              "status": "recommended",
+              "rank": 1,
+              "reason": "Recommended: it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min)."
+            },
+            "checkpoints": [
+              {
+                "checkpoint_id": "route-2-cp-1",
+                "arrival_time": "2026-12-09T08:46:19.272727Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T09:00:00Z",
+                  "wind_mph": 2.113,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 2.113,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 2.113 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 0.0,
+                  "represented_to_miles": 97.5
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-2",
+                "arrival_time": "2026-12-09T10:08:08.363636Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T10:00:00Z",
+                  "wind_mph": 1.118,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 1.118,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 1.118 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 97.5,
+                  "represented_to_miles": 150.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-3",
+                "arrival_time": "2026-12-09T10:40:52Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T11:00:00Z",
+                  "wind_mph": 2.299,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 2.299,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 2.299 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 150.0,
+                  "represented_to_miles": 190.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-4",
+                "arrival_time": "2026-12-09T11:35:24.727273Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T12:00:00Z",
+                  "wind_mph": 2.548,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 2.548,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 2.548 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 190.0,
+                  "represented_to_miles": 235.0
+                }
+              },
+              {
+                "checkpoint_id": "route-2-cp-5",
+                "arrival_time": "2026-12-09T12:19:02.909091Z",
+                "weather": {
+                  "status": "available",
+                  "forecast_time": "2026-12-09T12:00:00Z",
+                  "wind_mph": 1.926,
+                  "rain_inches_per_hour": 0.0,
+                  "snow_inches_per_hour": 0.0,
+                  "unavailable_reason": null
+                },
+                "risk": {
+                  "assessed": true,
+                  "level": {
+                    "key": "low",
+                    "label": "Low",
+                    "score": 1
+                  },
+                  "governing_hazards": ["wind", "rain", "snow"],
+                  "hazards": [
+                    {
+                      "hazard": "wind",
+                      "value": 1.926,
+                      "unit": "mph",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "rain",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    },
+                    {
+                      "hazard": "snow",
+                      "value": 0.0,
+                      "unit": "in/h",
+                      "level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "weather_level": {
+                        "key": "low",
+                        "label": "Low",
+                        "score": 1
+                      },
+                      "load_rule": null
+                    }
+                  ],
+                  "explanation": "Low risk: wind 1.926 mph, rain 0 in/h, snow 0 in/h. All are below the Moderate thresholds.",
+                  "represented_from_miles": 235.0,
+                  "represented_to_miles": 255.0
+                }
+              }
+            ]
+          }
+        ],
+        "recommendation": {
+          "status": "recommended",
+          "recommended_route_id": "route-2",
+          "message": "Route 2 is recommended: it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min).",
+          "deciding_factor": "it matches Route 1 on risk and is quicker (4 h 38 min against 5 h 30 min)",
+          "caveats": []
+        }
+      }
+    ]
+  }
+}
