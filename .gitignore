@@ -1,0 +1,30 @@
+# --- Secrets: only the *.example templates are committed ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# --- Node / frontend ---
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.local
+npm-debug.log*
+
+# --- Editors / OS ---
+# Claude Code's local settings (permission allowlist with machine-specific paths): not part of the project.
+.claude/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
